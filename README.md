@@ -4,6 +4,11 @@ A C implementation of a subset of the Unix `ls` command. It parses command-line 
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Unix directory traversal and file metadata inspection.
+- Command-line option parsing, sorting, and formatting directory listings.
+
 ## Build and run
 
 From the repository root in a Linux shell, with Make and Clang installed:
